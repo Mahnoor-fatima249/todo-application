@@ -30,3 +30,11 @@ ul { list-style: none; padding: 0; margin: 0; }
 .actions { display: flex; gap: 6px; }
 .delete { border-color: #a11d1d; color: #a11d1d; }
 footer { text-align: center; padding: 16px; color: #546773; }
+
+/* Checked tasks ke liye line-through */
+input[type="checkbox"]:checked + *,
+.task-item.completed .task-title,
+.completed {
+  text-decoration: line-through;
+  color: #9ca3af;
+}

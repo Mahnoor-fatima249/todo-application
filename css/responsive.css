@@ -11,3 +11,18 @@
   .task { flex-wrap: wrap; }
   .actions { width: 100%; justify-content: flex-end; }
 }
+
+@media (max-width: 768px) {
+  .task-form,
+  .task-form-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
